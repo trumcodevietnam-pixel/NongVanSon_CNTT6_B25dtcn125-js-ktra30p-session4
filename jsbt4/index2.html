@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let Fizz;
+      for (let i = 1; i <= 50; i++) {
+        if (i % 3 === 0) {
+          console.log(Fizz);
+          Fizz++;
+        } else if (i % 5 === 0) {
+          console.log(Buzz);
+        } else if (i % 3 === 0 && i % 5 === 0) {
+          console.log(FizzBuzz);
+        }
+        if (i % 3 !== 0 || (i % 3 !== 0 && i % 5 !== 0)) {
+          console.log(i);
+        }
+      }
+      console.log(` Tổng của tất cả các số đã 
+in ra chữ fizz: ${Fizz}`);
+    </script>
+  </body>
+</html>
